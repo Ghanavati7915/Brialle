@@ -1,0 +1,14 @@
+C:\Users\Paul.Paul-PC\Desktop\BrailleCsharp2010\Braille\Braille\bin\Debug\Braille.exe
+C:\Users\Paul.Paul-PC\Desktop\BrailleCsharp2010\Braille\Braille\bin\Debug\Braille.pdb
+C:\Users\Paul.Paul-PC\Desktop\BrailleCsharp2010\Braille\Braille\obj\x86\Debug\WindowsFormsApplication2.Form1.resources
+C:\Users\Paul.Paul-PC\Desktop\BrailleCsharp2010\Braille\Braille\obj\x86\Debug\WindowsFormsApplication1.Properties.Resources.resources
+C:\Users\Paul.Paul-PC\Desktop\BrailleCsharp2010\Braille\Braille\obj\x86\Debug\Braille.csproj.GenerateResource.Cache
+C:\Users\Paul.Paul-PC\Desktop\BrailleCsharp2010\Braille\Braille\obj\x86\Debug\Braille.exe
+C:\Users\Paul.Paul-PC\Desktop\BrailleCsharp2010\Braille\Braille\obj\x86\Debug\Braille.pdb
+C:\Users\Ahmad\Desktop\C#\Braille\bin\Debug\Braille.exe
+C:\Users\Ahmad\Desktop\C#\Braille\bin\Debug\Braille.pdb
+C:\Users\Ahmad\Desktop\C#\Braille\obj\x86\Debug\WindowsFormsApplication2.Form1.resources
+C:\Users\Ahmad\Desktop\C#\Braille\obj\x86\Debug\WindowsFormsApplication1.Properties.Resources.resources
+C:\Users\Ahmad\Desktop\C#\Braille\obj\x86\Debug\Braille.csproj.GenerateResource.Cache
+C:\Users\Ahmad\Desktop\C#\Braille\obj\x86\Debug\Braille.exe
+C:\Users\Ahmad\Desktop\C#\Braille\obj\x86\Debug\Braille.pdb
